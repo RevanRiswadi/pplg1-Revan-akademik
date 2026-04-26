@@ -65,8 +65,8 @@
                 <div id="collapseTwo" class="collapse" aria-labelledby="headingTwo" data-parent="#accordionSidebar">
                     <div class="bg-white py-2 collapse-inner rounded">
                         <a class="collapse-item" href="siswa/siswa.php">Siswa</a>
-                        <a class="collapse-item" href="cards.html">Kelas</a>
-                        <a class="collapse-item" href="cards.html">Jurusan</a>
+                        <a class="collapse-item" href="kelas/kelas.php">Kelas</a>
+                        <a class="collapse-item" href="jurusan/jurusan.php">Jurusan</a>
                     </div>
                 </div>
             </li>
